@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ember Trail – pure CSS sprite animation</title>
+    <meta
+      name="description"
+      content="A looping scene animated entirely with CSS: sprite walk cycle, jump, spin, parallax and a day-to-night sky."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main
+      class="scene"
+      id="scene"
+      aria-label="Animated scene: a small creature walks, jumps and spins across a hillside while the sky changes from day to night"
+    >
+      <div class="sky"></div>
+      <div class="stars"></div>
+      <div class="orb"></div>
+      <div class="clouds clouds--far"></div>
+      <div class="clouds clouds--near"></div>
+      <div class="hills hills--far"></div>
+      <div class="hills hills--near"></div>
+      <div class="ground"></div>
+      <div class="hero">
+        <div class="hero__shadow"></div>
+        <div class="hero__jump">
+          <div class="hero__spin">
+           <div class="sprite"></div>
+          </div>
+         </div>
+      </div>
+      <div class="pokeball"></div>
+      <h1 class="title">Way</h1>
+      <button class="toggle" id="toggle" type="button" aria-pressed="false">
+        Pause
+      </button>
+    </main>
+    <script src="js/ux.js"></script>
+  </body>
+</html>
