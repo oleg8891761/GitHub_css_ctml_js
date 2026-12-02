@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Новорічна листівка з теплими побажаннями."
+    />
+    <title>З Новим роком!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="main.css" />
+    
+  </head>
+  <body class="page">
+    <header class="header">
+      <a class="logo" href="#" aria-label="Новорічна листівка">
+        <span class="logo__icon" aria-hidden="true">✧</span>
+        <span class="logo__text">Зимова казка</span>
+      </a>
+      <span class="header__label">Святкова листівка · 2027</span>
+    </header>
+
+    <main class="main">
+      <section class="greeting" aria-labelledby="greeting-title">
+        <div class="greeting__content">
+          <p class="greeting__eyebrow">
+            <span class="greeting__eyebrow-line"></span> Час маленьких див
+            <span class="greeting__eyebrow-line"></span>
+          </p>
+          <h1 class="greeting__title" id="greeting-title">
+            З Новим <span class="greeting__title-accent">роком!</span>
+          </h1>
+          <p class="greeting__lead">
+            Нехай здійснюються мрії,<br />а кожен день дарує світло.
+          </p>
+          <p class="greeting__text">
+            Бажаю вам теплої домівки, внутрішнього спокою, щирої посмішки поруч 
+            та натхнення для нових успіхів. Нехай наступний рік буде багатим на чудові зустрічі,
+             радісні новини та щасливі моменти.
+          </p>
+          <button class="button button--gold" type="button" id="wish-button">
+            <span class="button__label">Відкрити побажання</span>
+            <span class="button__icon" aria-hidden="true">✧</span>
+          </button>
+          <p class="greeting__signature">
+            З найкращими побажаннями.
+            <span class="greeting__signature-heart">♥</span>
+          </p>
+        </div>
+
+        <div
+          class="scene"
+          aria-label="Ілюстрація прикрашеної новорічної ялинки"
+        >
+          <div class="scene__moon"></div>
+          <div class="scene__star scene__star--one">✦</div>
+          <div class="scene__star scene__star--two">✧</div>
+          <div class="scene__star scene__star--three">✦</div>
+          <div class="tree">
+            <div class="tree__star">⋆</div>
+            <div class="tree__layer tree__layer--top"></div>
+            <div class="tree__layer tree__layer--middle"></div>
+            <div class="tree__layer tree__layer--bottom"></div>
+            <span class="tree__ornament tree__ornament--one"></span>
+            <span class="tree__ornament tree__ornament--two"></span>
+            <span class="tree__ornament tree__ornament--three"></span>
+            <span class="tree__ornament tree__ornament--four"></span>
+            <span class="tree__ornament tree__ornament--five"></span>
+            <span class="tree__ornament tree__ornament--six"></span>
+            <span class="tree__garland tree__garland--one"></span>
+            <span class="tree__garland tree__garland--two"></span>
+            <div class="tree__trunk"></div>
+          </div>
+          <div class="gift gift--one"><span class="gift__ribbon"></span></div>
+          <div class="gift gift--two"><span class="gift__ribbon"></span></div>
+          <div class="scene__ground"></div>
+        </div>
+      </section>
+
+      <section class="wish-panel" id="wish-panel" aria-live="polite" hidden>
+        <span class="wish-panel__sparkle" aria-hidden="true">✦</span>
+	
+
+        <p class="wish-panel__text">
+          Нехай у новому році буде більше приводів для радості, сил для
+          важливого й часу для тих, кого любите.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__year">2027</span>
+      <span class="footer__message">Нехай новий рік щасливий!</span>
+      <span class="footer__decoration" aria-hidden="true">✧ ❄ ✧</span>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

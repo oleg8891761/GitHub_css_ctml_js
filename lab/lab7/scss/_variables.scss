@@ -1,0 +1,26 @@
+// Кольорова палітра
+$color-night: #071b2b;
+$color-night-light: #102d40;
+$color-ice: #d9eff4;
+$color-white: #fffdf7;
+$color-gold: #f4d58d;
+$color-gold-dark: #c79a4b;
+$color-red: #b94b50;
+$color-green: #1c594b;
+$color-text: #f5f1e8;
+$color-muted: #c1d0d5;
+
+// Типографіка
+$font-main: 'Montserrat', Arial, sans-serif;
+$font-script: 'Great Vibes', cursive;
+$font-size-body: 1rem;
+$font-size-title: clamp(3.4rem, 7vw, 6.8rem);
+
+// Відступи та оформлення
+$space-xs: 0.5rem;
+$space-sm: 1rem;
+$space-md: 1.5rem;
+$space-lg: 2.5rem;
+$space-xl: 4rem;
+$radius-card: 1.5rem;
+$shadow-soft: 0 1.5rem 5rem rgba(0, 0, 0, 0.25);

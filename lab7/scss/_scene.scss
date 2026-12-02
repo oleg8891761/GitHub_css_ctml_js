@@ -1,0 +1,169 @@
+@use 'variables' as *;
+
+.scene {
+  position: relative;
+  min-height: 490px;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+
+  &__moon {
+    position: absolute;
+    top: 3%;
+    right: 12%;
+    width: 6.5rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: $color-gold;
+    opacity: 0.9;
+    box-shadow: 0 0 3rem rgba($color-gold, 0.25);
+    z-index: -1;
+  }
+
+  &__star { position: absolute; color: $color-gold; text-shadow: 0 0 1rem rgba($color-gold, 0.8); }
+  &__star--one { top: 16%; left: 13%; font-size: 1.8rem; }
+  &__star--two { top: 37%; right: 5%; font-size: 2rem; }
+  &__star--three { bottom: 23%; left: 8%; font-size: 1.3rem; }
+
+  &__ground {
+    position: absolute;
+    bottom: 3%;
+    width: 90%;
+    height: 3.2rem;
+    border-radius: 50%;
+    background: rgba($color-ice, 0.12);
+    filter: blur(0.5rem);
+    z-index: -1;
+  }
+}
+
+.tree {
+  position: relative;
+  width: 330px;
+  height: 420px;
+  margin-top: 2rem;
+
+  &__star {
+    position: absolute;
+    top: -1.3rem;
+    left: 50%;
+    z-index: 5;
+    color: $color-gold;
+    font-size: 3rem;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 0 0.8rem rgba($color-gold, 0.7));
+  }
+
+  &__layer {
+    position: absolute;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-left: solid transparent;
+    border-right: solid transparent;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 0.6rem 0.4rem rgba(0, 0, 0, 0.18));
+  }
+
+  &__layer--top {
+    top: 2.5rem;
+    border-left-width: 5.5rem;
+    border-right-width: 5.5rem;
+    border-bottom: 8rem solid #26735d;
+  }
+
+  &__layer--middle {
+    top: 8rem;
+    border-left-width: 7.5rem;
+    border-right-width: 7.5rem;
+    border-bottom: 10rem solid #1d604f;
+  }
+
+  &__layer--bottom {
+    top: 14.5rem;
+    border-left-width: 9.7rem;
+    border-right-width: 9.7rem;
+    border-bottom: 12rem solid #174d42;
+  }
+
+  &__trunk {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 3.2rem;
+    height: 4.5rem;
+    background: #795039;
+    transform: translateX(-50%);
+    border-radius: 0.2rem;
+  }
+
+  &__ornament {
+    position: absolute;
+    z-index: 3;
+    width: 1rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: $color-red;
+    box-shadow: inset -3px -3px 5px rgba(0, 0, 0, 0.2), 0 0 0.7rem rgba($color-gold, 0.25);
+  }
+
+  &__ornament--one { top: 7rem; left: 48%; background: $color-gold; }
+  &__ornament--two { top: 12rem; left: 28%; }
+  &__ornament--three { top: 13rem; right: 25%; background: #e8c76e; }
+  &__ornament--four { top: 19rem; left: 19%; background: #e8c76e; }
+  &__ornament--five { top: 21rem; right: 17%; }
+  &__ornament--six { top: 16rem; left: 48%; background: #d9eff4; }
+
+  &__garland {
+    position: absolute;
+    left: 50%;
+    z-index: 2;
+    width: 11rem;
+    height: 3rem;
+    border-bottom: 2px solid rgba($color-gold, 0.8);
+    border-radius: 50%;
+    transform: translateX(-50%) rotate(-7deg);
+  }
+
+  &__garland--one { top: 9rem; }
+  &__garland--two { top: 17rem; width: 17rem; transform: translateX(-50%) rotate(5deg); }
+}
+
+.gift {
+  position: absolute;
+  bottom: 5%;
+  z-index: 4;
+  width: 5.5rem;
+  height: 4.5rem;
+  background: $color-red;
+  border-radius: 0.25rem;
+  box-shadow: 0 0.8rem 1.5rem rgba(0, 0, 0, 0.2);
+
+  &--one { left: 10%; transform: rotate(-7deg); }
+  &--two { right: 9%; width: 4.7rem; height: 3.8rem; background: #d1a34f; transform: rotate(6deg); }
+
+  &__ribbon {
+    position: absolute;
+    left: 43%;
+    width: 0.8rem;
+    height: 100%;
+    background: rgba($color-white, 0.75);
+
+    &::before, &::after {
+      content: '';
+      position: absolute;
+      top: -0.7rem;
+      width: 1rem;
+      height: 0.8rem;
+      border: 3px solid $color-white;
+      border-radius: 100% 100% 0 100%;
+    }
+    &::before { left: -0.8rem; transform: rotate(25deg); }
+    &::after { left: 0.3rem; transform: rotate(65deg) scaleX(-1); }
+  }
+}
+
+@media (max-width: 760px) {
+  .scene { min-height: 440px; }
+  .tree { transform: scale(0.88); transform-origin: center center; }
+}
