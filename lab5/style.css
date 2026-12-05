@@ -1,8 +1,8 @@
 :root {
-  --green:#ffbd66;
-  --dark:var(--grey);
-  --grey: #500eae;
-  --dark-2: #292a32;
+  --green: #B9FF66;
+  --dark: #191A23;
+  --grey: #F3F3F3;
+  --dark-2: #292A32;
   --placeholder: #898989;
   --black: #000;
   --white: #fff;
@@ -11,9 +11,7 @@
   --radius-btn: 14px;
   --shadow: 0 5px 0 var(--dark);
 
-  --font:
-    "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
-    sans-serif;
+  --font: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 /* Reset */

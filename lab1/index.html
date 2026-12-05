@@ -1,83 +1,487 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Особистий веб-сайт | Олег Демедовський</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Особистий веб-сайт Олег Демедовський - Практична робота №1</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <header>
-        <h>Олег Демедовський</h>
-        <p>Студент факультету групи ТЦР-22</p>
-        <nev>
-            <ul>
-                <li><a href="#home">Головна</a></li>
-                <li><a href="#about">Про мене</a></li>
-                <li><a href="#practical">Практичні работи</a></li>
-                <li><a href="#labs">Лабораторні заняття</a></li>
-            </ul>
-        </nev>
-    </header>
-    <main id="home">
-        <section id="about">
-            <h2>Про мене</h2>
-            <img src="photo.png" alt="Фото студента Демедовський Олег" width="200">
-            <p><strong>Ім'я:</strong> Олег Демедовський</p>
-            <p><strong>Біографія:</strong>Дякую! Я студент другого курсу ТЦР-22, намагаюсь програмую, подобається
-                веб-технології і веб-дезайн.</p>
-            <p><strong>Контакти</strong> ivan.olegdemedovskij@gmail.com</p>
-        </section>
-        <section id="practical">
-            <h2>Практична робота</h2>
-            <ul>
-                <li>
-                    <a href="../../practice/pr1/index.html">Практична работа №1. Створення HTML-документа</a>
-                </li>
-                <li>
-                    <a href="../../practice/pr1/form.html">Практична работа №1. Створення форми</a>
-                </li>
-                <li>
-                    <a href="../../practice/pr2/index.html">Практична работа2. Робота зі стилями CSS, блокова модель та
-                        верстка </a>
-                </li>
-            </ul>
-        </section>
+    <h3>Розклад занять на місяць</h3>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Пн<br></th>
+                    <th>7.09.2026</th>
+                    <th>14.09.2026</th>
+                    <th>21.09.2026</th>
+                    <th>28.09.2026</th>
+                    <th>5.10.2026</th>
+                </tr>
+                <tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 пара<br>8:00–9:20</td>
+                    <td class="tdbg">УМ</td>
+                    <td class="tdbg">ВМ</td>
+                    <td>УМ</td>
+                    <td>ВМ</td>
+                    <td>УМ</td>
 
-        <section id="labs">
-            <h2>Лабораторні занняття</h2>
-            <ul>
-                <li>
-<<<<<<< HEAD:Lab1/Lab1index.html
-                    <a href="Lab1/index1.html">Лабораторна работа №1. Дослідження семантичної структури вебсторінок</a>
-                </li>
-                <li>
-                    <a href="lab2.html">Лабораторна робота №2. Створення адаптованого меню навігації.</a>
-                </li>
-            </ul>
-=======
-                    <a href="index.html">Лабораторна работа №1</a>
-                    <p>Дослідження семантичної структури вебсторінок.</p>
-                </li>
-            </ul>
-            <a href="#">Лабораторна робота №2</a>
-            <p>Створення адаптованого меню навігації.</p>
-            </li>
-            <li>
->>>>>>> 85997f400d4dddf22ca6452740f4e9acb8043861:lab/lab1/index.html
-        </section>
-    </main>
+                </tr>
+                <tr>
+                    <td>2 пара<br>9:30–10:50</td>
+                    <td>JJG</td>
+                    <td>УМ</td>
+                    <td class="tdbg">JJG</td>
+                    <td class="tdbg">УМ</td>
+                    <td>JJG</td>
+                </tr>
+                <tr>
+                    <td>3 пара<br>11:00–12:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>ФЛ</td>
+                    <td>--</td>
+                    <td>Фл</td>
+                </tr>
+                <tr>
+                    <td>4 пара<br>12:40–14:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>ВМ</td>
+                    <td>--</td>
+                    <td>ВМ</td>
+                </tr>
+                <tr>
+                    <td>5 пара<br>14:10–15:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>6 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>СП</td>
+                    <td>--</td>
+                    <td>СП</td>
+                </tr>
 
-    <footer>
-        <p>Контакти: olegdemedovskij@gmail.com | Телефон: +380 0507627116</p>
-        <p>Соціальні мережи: <a href="https://linkedin.com" target="_blank">Gmail</a></p>
-        <p>Роки навчання: 2024 - 2028</p>
-        <p>GitHub: <a href="https://github.com/oleg8891761/GitHub_css_ctml_js" target="_blank">Репрозиторій проєкту</a></p>
-        <p>© 2026 Демедовський Олег. Права захищені.</p>
-    </footer>
+                <tr>
+                    <td>7 пара<br>15:40–17:00</td>
+                    <td colspan="7">Клітинка 1 - 7</td>
+                    
+                </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Вт<br></th>
+                    <th>8.09.2026</th>
+                    <th>15.09.2026</th>
+                    <th>22.09.2026</th>
+                    <th>29.09.2026</th>
+                    <th>6.10.2026</th>
+                <tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 пара<br>8:00–9:20</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
 
+                </tr>
+                <tr>
+                    <td>2 пара<br>9:30–10:50</td>
+                    <td>--</td>
+                    <td>JJG</td>
+                    <td>--</td>
+                    <td>JJG</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>3 пара<br>11:00–12:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>4 пара<br>12:40–14:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>5 пара<br>14:10–15:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>6 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>СП</td>
+                    <td>--</td>
+                    <td>СП</td>
+                </tr>
+
+                <tr>
+                    <td>7 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Ср<br></th>
+                    <th>9.09.2026</th>
+                    <th>16.09.2026</th>
+                    <th>23.09.2026</th>
+                    <th>30.09.2026</th>
+                    <th>7.10.2026</th>
+                <tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 пара<br>8:00–9:20</td>
+                    <td>АМПК</td>
+                    <td>--</td>
+                    <td>АМПК</td>
+                    <td>--</td>
+                    <td>--</td>
+
+                </tr>
+                <tr>
+                    <td>2 пара<br>9:30–10:50</td>
+                    <td>--</td>
+                    <td>АМПК</td>
+                    <td>WEB</td>
+                    <td>АМПК</td>
+                    <td>WEB</td>
+                </tr>
+                <tr>
+                    <td>3 пара<br>11:00–12:30</td>
+                    <td>--</td>
+                    <td>УМ</td>
+                    <td>WEB</td>
+                    <td>УМ</td>
+                    <td>WEB</td>
+                </tr>
+                <tr>
+                    <td>4 пара<br>12:40–14:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>5 пара<br>14:10–15:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>6 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>СП</td>
+                    <td>--</td>
+                    <td>СП</td>
+                </tr>
+
+                <tr>
+                    <td>7 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Чт<br></th>
+                    <th>10.09.2026</th>
+                    <th>17.09.2026</th>
+                    <th>24.09.2026</th>
+                    <th>1.10.2026</th>
+                    <th>8.10.2026</th>
+
+                <tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 пара<br>8:00–9:20</td>
+                    <td>--</td>
+                    <td>WEB</td>
+                    <td>--</td>
+                    <td>WEB</td>
+                    <td>--</td>
+
+                </tr>
+                <tr>
+                    <td>2 пара<br>9:30–10:50</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>3 пара<br>11:00–12:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>4 пара<br>12:40–14:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>5 пара<br>14:10–15:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>6 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+
+                <tr>
+                    <th>Пт<br></th>
+                    <th>11.09.2026</th>
+                    <th>18.09.2026</th>
+                    <th>25.09.2026</th>
+                    <th>9.10.2026</th>
+                    <th>16.10.2026</th>
+                <tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 пара<br>8:00–9:20</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+
+                </tr>
+                <tr>
+                    <td>2 пара<br>9:30–10:50</td>
+                    <td>--</td>
+                    <td>ФВ</td>
+                    <td>ВМ</td>
+                    <td>ФВ</td>
+                    <td>ВМ</td>
+                </tr>
+                <tr>
+                    <td>3 пара<br>11:00–12:30</td>
+                    <td>--</td>
+                    <td>ВМ</td>
+                    <td>ВМ</td>
+                    <td>ВМ</td>
+                    <td>ВМ</td>
+                </tr>
+                <tr>
+                    <td>4 пара<br>12:40–14:00</td>
+                    <td>--</td>
+                    <td>JJG</td>
+                    <td>ФЛ</td>
+                    <td>JJG</td>
+                    <td>ФЛ</td>
+                </tr>
+                <tr>
+                    <td>5 пара<br>14:10–15:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+
+                <tr>
+
+                    <td>6 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>СП</td>
+                    <td>--</td>
+                    <td>СП</td>
+                </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Сб<br></th>
+                    <th>12.09.2026</th>
+                    <th>19.09.2026</th>
+                    <th>26.09.2026</th>
+                    <th>3.10.2026</th>
+                    <th>10.10.2026</th>
+                <tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 пара<br>8:00–9:20</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+
+                </tr>
+                <tr>
+                    <td>2 пара<br>9:30–10:50</td>
+                    <td><span>СП</span></td>
+                    <td>СП</td>
+                    <td>СП</td>
+                    <td>СП</td>
+                    <td>СП</td>
+                </tr>
+                <tr>
+                    <td>3 пара<br>11:00–12:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>4 пара<br>12:40–14:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>5 пара<br>14:10–15:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>6 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Нд<br></th>
+                    <th>12.09.2026</th>
+                    <th>18.09.2026</th>
+                    <th>25.09.2026</th>
+                    <th>2.10.2026</th>
+                    <th>9.10.2026</th>
+                <tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 пара<br>8:00–9:20</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+
+                </tr>
+                <tr>
+                    <td>2 пара<br>9:30–10:50</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>3 пара<br>11:00–12:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>4 пара<br>12:40–14:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>5 пара<br>14:10–15:30</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+                <tr>
+                    <td>6 пара<br>15:40–17:00</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 </body>
 
 </html>
